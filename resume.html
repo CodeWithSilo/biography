@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+    <nav class="navbar">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="resume.html">Resume</a>
+                <a href="#">Portfolio</a>
+            </div>
+            <div class="contact"><a href="#">07080264007</a></div>
+        </nav>
+
+        <section class="resume-section">
+    <div class="resume-bg"></div>
+    <div class="overlay"></div>
+
+    <div class="resume-container">
+        <div class="resume-col">
+            <h3>SOFTWARE SKILLS</h3>
+            <div class="skill-item">
+                <p>HTML5 / CSS3</p>
+                <div class="bar"><span style="width: 95%;"></span></div>
+            </div>
+            <div class="skill-item">
+                <p>JavaScript (ES6+)</p>
+                <div class="bar"><span style="width: 85%;"></span></div>
+            </div>
+            <div class="skill-item">
+                <p>React.js</p>
+                <div class="bar"><span style="width: 80%;"></span></div>
+            </div>
+
+            <h3 class="margin-top">LANGUAGES</h3>
+            <div class="skill-item">
+                <p>English</p>
+                <div class="bar"><span style="width: 90%;"></span></div>
+            </div>
+        </div>
+
+        <div class="resume-col">
+            <h3>EXPERIENCE</h3>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="dot"></span>
+                    <p class="date">2026 - Present</p>
+                    <p class="job-title">Front-End Developer</p>
+                    <p class="company">Freelance / Agency</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="dot"></span>
+                    <p class="date">2023 - 2025</p>
+                    <p class="job-title">Junior Web Developer</p>
+                    <p class="company">Tech Solutions Inc.</p>
+                </div>
+            </div>
+
+            <h3 class="margin-top">EDUCATION</h3>
+            <p class="edu-text">B.Sc in Computer Science</p>
+        </div>
+
+        <div class="resume-col">
+            <h3>WHAT CAN I DO?</h3>
+            <ul class="do-list">
+                <li>Responsive Web Design</li>
+                <li>API Integration</li>
+                <li>Performance Optimization</li>
+                <li>UI/UX Prototyping</li>
+            </ul>
+
+            <h3 class="margin-top">HOBBIES</h3>
+            <div class="hobbies">
+                <span>💻 Coding</span>
+                <span>📸 Photography</span>
+                <span>✈️ Travel</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <style>
+            nav{
+                background-color: black;
+            }
+
+            .resume-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 10%;
+    background: #0b0b0b;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.resume-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Three equal columns */
+    gap: 50px;
+    width: 100%;
+    z-index: 2;
+}
+
+/* Headings with blue underline */
+h3 {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.margin-top { margin-top: 40px; }
+
+/* Skill Bars */
+.skill-item p { font-size: 0.8rem; margin-bottom: 5px; color: #bbb; }
+.bar {
+    width: 100%;
+    height: 4px;
+    background: #333;
+    margin-bottom: 15px;
+    position: relative;
+}
+.bar span {
+    position: absolute;
+    height: 100%;
+    background: #3498db;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.bar span::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    right: -4px;
+}
+
+/* Timeline/Experience */
+.timeline-item {
+    border-left: 1px solid #333;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    position: relative;
+}
+.dot {
+    position: absolute;
+    left: -5px;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background: #3498db;
+    border-radius: 50%;
+}
+.date { font-size: 0.7rem; color: #3498db; }
+.job-title { font-weight: bold; margin-top: 5px; }
+.company { font-size: 0.85rem; color: #888; }
+
+
+@media (max-width: 768px) {
+    .resume-container {
+        grid-template-columns: 1fr; /* Change to 1 column */
+        gap: 30px;
+    }
+
+    .resume-section {
+        padding: 80px 5%;
+    }
+    
+    h3 {
+        font-size: 1rem;
+    }
+}
+        </style>
+</body>
+</html>

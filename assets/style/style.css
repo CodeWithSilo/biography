@@ -1,0 +1,166 @@
+/* Basic Reset */
+* { margin: 0; padding: 0; font-family: 'Arial', sans-serif; }
+
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10px;
+    overflow: hidden;
+    color: white;
+}
+
+/* Video Styling */
+.video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover; /* This makes it act like a background-image */
+    z-index: -1;
+}
+
+/* Dark Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Adjust darkness here */
+    z-index: -1;
+}
+
+/* Navigation */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px  40px;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.contact{
+    color: white;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+
+/* Typography */
+.hero-content h3 { font-size: 1.5rem; letter-spacing: 5px; font-weight: 300; }
+.hero-content h1 { font-size: 5rem; font-weight: 900; line-height: 0.9; }
+.hero-content p { font-size: 1.2rem; letter-spacing: 3px; margin: 20px 0; font-style: italic; color: #ccc; }
+
+/* Buttons */
+.btn-outline {
+    display: inline-block;
+    padding: 10px 30px;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: black;
+}
+
+.social-icons {
+    position: absolute;
+    bottom: 30px;
+    left: 50px;
+    gap: 15px;
+    display: flex;
+}
+
+.social-icons {
+    position: absolute;
+    bottom: 40px; /* Space from the bottom of the phone screen */
+    left: 50%;
+    transform: translateX(-50%); /* Centers the icons perfectly on mobile */
+    display: flex;
+    gap: 30px; /* Space between icons */
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.8rem; /* Size of the icons */
+    transition: 0.3s;
+    opacity: 0.8;
+}
+
+/* Hover effects (for when you're testing on desktop) */
+.social-icons a:hover {
+    opacity: 1;
+    transform: translateY(-5px);
+}
+
+/* Media Query for Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+    
+    .navbar {
+        padding: 15px 20px; /* Reduce padding for smaller screens */
+    }
+
+    .navbar a {
+        font-size: 0.8rem; /* Smaller links */
+        margin-right: 10px;
+    }
+
+    .contact {
+        font-size: 0.8rem; /* Keeps the phone number on one line */
+    }
+
+    .hero {
+        padding-left: 2%; /* Bring text more toward the center */
+        justify-content: center; /* Center content vertically on mobile */
+    }
+
+    .hero-content h1 {
+        font-size: 3rem; /* Shrink the big name text so it fits */
+    }
+
+    .hero-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .btns {
+        display: flex;
+        flex-direction: column; /* Stack buttons on top of each other */
+        gap: 10px;
+    }
+
+    .btn-outline {
+        text-align: center;
+        width: 150px; /* Give them a consistent width */
+    }
+
+    .video-bg {
+        /* This ensures the video fills the tall screen without stretching */
+        object-fit: cover; 
+        width: 100vw;
+        height: 100vh;
+    }
+}
+
+
